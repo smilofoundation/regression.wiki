@@ -1,0 +1,3 @@
+- Tests
+    - [Smilo BFT Test Specification](https://github.com/smilofoundation/regression/wiki/BFT-Test-Specification)
+    - [Smilo  BFT on Smilo Test Specification](https://github.com/smilofoundation/regression/wiki/BFT-on-Smilo-Test-Specification)
